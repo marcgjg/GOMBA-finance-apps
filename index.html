@@ -4,6 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>GOMBA – Finance Course | IE Business School</title>
+  <meta name="description" content="Interactive apps for the GOMBA Finance course: present value, bonds, NPV and IRR, portfolio selection, cost of capital, capital structure and business valuation." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="GOMBA – Finance Course | IE Business School" />
+  <meta property="og:description" content="Interactive apps for the GOMBA Finance course: present value, bonds, NPV and IRR, portfolio selection, cost of capital, capital structure and business valuation." />
   <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABCGlDQ1BJQ0MgUHJvZmlsZQAAeJxjYGA8wQAELAYMDLl5JUVB7k4KEZFRCuwPGBiBEAwSk4sLGHADoKpv1yBqL+viUYcLcKakFicD6Q9ArFIEtBxopAiQLZIOYWuA2EkQtg2IXV5SUAJkB4DYRSFBzkB2CpCtkY7ETkJiJxcUgdT3ANk2uTmlyQh3M/Ck5oUGA2kOIJZhKGYIYnBncAL5H6IkfxEDg8VXBgbmCQixpJkMDNtbGRgkbiHEVBYwMPC3MDBsO48QQ4RJQWJRIliIBYiZ0tIYGD4tZ2DgjWRgEL7AwMAVDQsIHG5TALvNnSEfCNMZchhSgSKeDHkMyQx6QJYRgwGDIYMZAKbWPz9HbOBQAAADRElEQVR4nO2XT2gcVRzHP+/NZHazu+l213TRRaO2gdiuB0uqlFhbxCiWCEHa7b2XeqgIDaW5iBeltPRUCh6koD3lIj34Bw+2CormIC00UutB0IIklaTGZbP/Zua9Xw+b3aBuxmYlTQ/9XmbmzZ/f533f9/1glIgIGyi9kcUfANz/AAJYaR7XS27UTQUotY7VWcWB1ozLgTC9IDSM/G183QEAfCu8fU148wc4eV3WbRn+BSA0rQ8s3KwoLIpfKworzTCEoUVEEJH2+f+R6tQJWxBX/4IvZuHgAAylVv+IiKC6DEvnEIqAUnww8SHXZ25QefFZTp4p4vshZ89+ycWLV/EbIa/uf5oTJ/aTTie6h5AOstaKiMjOne8JjMvY2DkREXlt7JzAAXGdN2RT31sCB2R4+F0plapirW2/txZF9oFU0kNrj3w+zeXLN/js828YeGwr330/ycyP7zA6OsKVK9c4f/5blFIYs/Y8RPYBawVrLUopvv7qZ7Tu4datJV7YcwZrBWMsEPLpJzNMTLzSVc+IBGhJAclUDJGQwcEtjDy/jUYjJJn0cF3D9u0Dzee6IIhcAq0VjuMQBIbx8WcQcfD9BseOjXLhwmEKhTzZbJojR/Z2HcJIB8rlBsbUmJ0rsWNHnsnJIqdPT1EoHAdSwDyu00+xuItC4dGuICIB9uwdJP2Q8NzuJwmtcOrU6+we2crU1DTz80sMD7/M0aMv8cRAltA2i3fKoRPB1LERra5Wi7rb8f9WpAMf/2b4ow6eQ7uAMQZoBs5awXHUsu2ywiArB1fDoccVKVd1xIwECD2HcgNigFqOqyi9st0EQgNO695yYa3bzRQbgokwOXIJfv9lji3ZXqyFSrWB62ocR1OrBWjdnHkmk6BUqgEQi7lorSmX68TjLrVaQC6fAS/WBvqnOjrQQnr/o2my2QSZTJLbt5cIAsPin1UeyW8mlfJYXKyyb98Qly79xFNDD1Op+MzOlejvT1Kt+iggl0tTPLirDbwmBxYWylgrTSut0NvbgzFCvR7gOBpjLH19cer1gCAwJBIenudSKtWIx3vw/ZAwNORym3BdZ+1LcC8UGcK7Y1veAateR7foDXfg/v4veABwL3QH49i57W9ZbAoAAAAASUVORK5CYII=" />
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -353,8 +357,9 @@
     </div>
   </div>
 
-  <p class="portal-footer">All apps open in a new tab · © 2026 Marc Goergen. All rights reserved. · Last updated 22 December 2026</p>
+  <p class="portal-footer">All apps open in a new tab · © <span id="cy">2026</span> Marc Goergen. All rights reserved. · Last updated 22 December 2026</p>
 
 </main>
+<script>document.getElementById("cy").textContent = new Date().getFullYear();</script>
 </body>
 </html>
