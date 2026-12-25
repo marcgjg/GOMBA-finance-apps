@@ -223,10 +223,15 @@
       .session-col { flex-basis: calc(25% - 9px); }
     }
 
+    /* Tablets and half-width windows: keep two columns that fill the page */
+    @media (max-width: 860px) {
+      .session-col { flex-basis: calc(50% - 6px); min-width: 0; max-width: calc(50% - 6px); }
+    }
+
     @media (max-width: 560px) {
       .header-top { flex-direction: column; align-items: flex-start; }
       .ie-logo { height: 48px; }
-      .session-col { max-width: 100%; }
+      .session-col { flex-basis: 100%; max-width: 100%; }
     }
   </style>
 </head>
